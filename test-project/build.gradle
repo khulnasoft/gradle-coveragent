@@ -2,7 +2,7 @@ plugins {
     id 'java'
     id 'jacoco'
     id 'groovy'
-    id 'com.khulnasoft.plugin.coverage-ai' version '0.0.2'
+    id 'com.khulnasoft.plugin.coveragent' version '0.0.2'
 }
 
 repositories {
@@ -14,9 +14,9 @@ dependencies {
     testImplementation 'org.junit.jupiter:junit-jupiter-api:5.8.1'
     testRuntimeOnly 'org.junit.jupiter:junit-jupiter-engine:5.8.1'
 }
-coverageAi {
+coveragent {
     apiKey = System.getenv("OPENAI_API_KEY")
-    coverageAiBinaryPath = System.getenv("COVERAGE_AI")
+    coveragentBinaryPath = System.getenv("COVERAGENT")
     coverage = 25
     iterations = 3
 }

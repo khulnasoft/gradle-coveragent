@@ -1,4 +1,4 @@
-name: Gradle Build and Test Coverage Ai Plugin
+name: Gradle Build and Test Coveragent Plugin
 
 on:
   push:
@@ -34,16 +34,16 @@ jobs:
       - name: Grant execute permission for gradlew
         run: chmod +x gradlew
 
-      - name: Build and Test Coverage Ai Plugin
-        working-directory: coverage-ai-plugin
+      - name: Build and Test Coveragent Plugin
+        working-directory: coveragent-plugin
         run: ../gradlew clean build --stacktrace --info
 
-      - name: Run Check for Coverage Ai Plugin
-        working-directory: coverage-ai-plugin
+      - name: Run Check for Coveragent Plugin
+        working-directory: coveragent-plugin
         run: ../gradlew check
 
       - name: Generate Jacoco Coverage Report
-        working-directory: coverage-ai-plugin
+        working-directory: coveragent-plugin
         run: ../gradlew jacocoTestReport
 
       - name: Upload Test Results
@@ -51,7 +51,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: test-results
-          path: coverage-ai-plugin/build/reports
+          path: coveragent-plugin/build/reports
 
       - name: Upload Code Coverage Report
         if: always()

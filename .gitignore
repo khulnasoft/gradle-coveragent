@@ -1,11 +1,11 @@
-/coverage-ai-plugin/.gradle/
-/coverage-ai-plugin/.idea/
-/coverage-ai-plugin/build/
-/coverage-ai-plugin/.java-version
+/coveragent-plugin/.gradle/
+/coveragent-plugin/.idea/
+/coveragent-plugin/build/
+/coveragent-plugin/.java-version
 /build/
 /.idea/
 /.gradle/
-/coverage-ai-plugin/reports/
+/coveragent-plugin/reports/
 /reports/
 .khulnasoft
 /test-project/build/

@@ -6,7 +6,7 @@
 <suppressions>
     <suppress checks="[a-zA-Z0-9]*" files="Test"/>
     <suppress checks="[a-zA-Z0-9]*" files="Spec"/>
-    <suppress files="CoverageAiExecutor.java" checks="FinalClass" />
+    <suppress files="CoveragentExecutor.java" checks="FinalClass" />
 
 
 </suppressions>

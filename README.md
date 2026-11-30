@@ -1,6 +1,6 @@
-# Gradle Coverage Ai Plugin
+# Gradle Coveragent Plugin
 
-The Gradle Coverage Ai Plugin is designed to help you increase code coverage in your Java projects. It integrates with Gradle to provide tasks that can be configured to run code coverage tools and report the results.
+The Gradle Coveragent Plugin is designed to help you increase code coverage in your Java projects. It integrates with Gradle to provide tasks that can be configured to run code coverage tools and report the results.
 
 ## Features
 
@@ -27,25 +27,25 @@ plugins {
 ```
 
 ### Configuration
-You can configure the plugin using the coverageAi extension in your build.gradle file:
+You can configure the plugin using the coveragent extension in your build.gradle file:
 ```groovy
-coverageAi {
+coveragent {
     apiKey = 'your-api-key'
     wanDBApiKey = 'your-wandb-api-key'
     iterations = 5
     coverage = 80
-    coverageAiBinaryPath = '/path/to/coverage-ai-binary'
+    coveragentBinaryPath = '/path/to/coveragent-binary'
 }
 ```
 
 ### Running the Plugin
 To run the plugin, use the following Gradle command:
 ```bash
-./gradlew coverageAiTask
+./gradlew coveragentTask
 ```
 
 ### Contributing
-We welcome contributions to the Gradle Coverage Ai Plugin! Here are some ways you can contribute:
+We welcome contributions to the Gradle Coveragent Plugin! Here are some ways you can contribute:
 
 ### Reporting Issues
 If you find a bug or have a feature request, please create an issue in the GitHub repository.
@@ -78,4 +78,4 @@ Navigate to your test project directory:
 cd test-project
 ```
 Follow the README in the test project to set up your environment and include the locally published plugin.
-[Coverage Ai Test Project README.md](test-project/README.md)
+[Coveragent Test Project README.md](test-project/README.md)
